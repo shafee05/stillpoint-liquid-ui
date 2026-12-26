@@ -1,0 +1,27 @@
+{
+  "name": "stillpoint-liquid-ui",
+  "version": "1.0.0",
+  "description": "Stillpoint \u2014 liquid soft-UI focus companion built with React, TypeScript and Vite",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "keywords": [],
+  "author": "Mohammad Shafee",
+  "license": "ISC",
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "puppeteer-core": "^26.2.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  },
+  "private": true,
+  "type": "module"
+}
